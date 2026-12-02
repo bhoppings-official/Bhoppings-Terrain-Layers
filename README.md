@@ -7,6 +7,8 @@
 
 This mod changes how Minecraft generates terrain by adding layer blocks for each major terrain type in the game and generating the world with them, just like snow. This creates smooth, realistic slopes that both look great and are easy to walk up.
 
+![Before and after screenshot](https://cdn.modrinth.com/data/cached_images/e46a6bcba80c83e0a418ca895c390c7548b685a9_0.webp)
+
 # Compatibility
 This mod has been tested with major world overhaul mods:
 - ✅ | Tectonic
